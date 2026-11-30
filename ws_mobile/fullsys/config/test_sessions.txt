@@ -1,0 +1,17 @@
+# Final-test sessions (FINDINGS RT). "<session> <world>". All 16 recorded on laptop B (scripted driver).
+20261113_182812 test # R01 laptop B
+20261112_200642 test # R02 laptop B
+20261112_201746 test # R03 laptop B
+20261113_184354 test # R04 laptop B
+20261113_190634 test # R05 laptop B
+20261112_202826 test # R06 laptop B
+20261112_203718 test # R07 laptop B
+20261113_192245 test # R08 laptop B
+20261113_193110 test # R09 laptop B
+20261112_204446 test # R10 laptop B
+20261113_193839 test # R11 laptop B
+20261112_205237 test # R12 laptop B
+20261113_194655 test # R13 laptop B
+20261112_211327 test # R14 laptop B
+20261112_212143 test # R15 laptop B
+20261113_195538 test # R16 laptop B

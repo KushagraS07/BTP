@@ -1,0 +1,31 @@
+2026-10-10 12:21:31 D1 20261010_121804 kept in fullsys_logs as role dev but FAILS F5 quality rule (IMU missing 3.0 % > 1 %); re-record with 6 VM cores
+2026-10-10 12:59:55 D1 20261010_125637 FAILS F5 (duration ~55 s < 60 s; IMU missing 0.3 %, check PASS 0.001); re-record
+2026-10-10 13:04:44 D1 20261010_130123 FAILS F5 (duration 56.3 s < 60 s; IMU 0.2 %, check PASS); sim runs ~0.6x real time in terrain world at 1 kHz
+2026-10-10 13:11:17 D1 20261010_130530 KEEP (66.9 s, IMU 0.2 %, check 0.000)
+2026-10-10 13:23:47 D2 20261010_131512 KEEP under F5a (65.4 s, IMU 0.2 %, flat check 0.000; 5 strip events excluded)
+2026-10-10 14:28:43 D3 20261010_142525 FAILS F5 (duration 49.3 s < 60 s; IMU 0.3 %, flat check 0.007); re-record
+2026-10-10 14:35:53 D3 20261010_143058 KEEP under F5a (75.0 s, IMU 0.3 %, flat check 0.000; incl. slide down icy ramp)
+2026-10-10 14:54:08 D4 20261010_143931 KEEP under F5a (78.1 s, IMU 0.3 %, flat check 0.003; 2 strip events excluded)
+2026-10-10 14:58:34 D5 20261010_145610 KEEP (76.1 s, IMU 0.1 %, check 0.000)
+2026-10-10 15:03:16 D6 20261010_150047 KEEP (85.3 s, IMU 0.2 %, check 0.003)
+2026-10-10 15:07:09 D7 20261010_150428 KEEP (87.7 s, IMU 0.4 %, check 0.007)
+2026-10-10 15:20:43 D8 20261010_151742 FAILS F5 (IMU missing 1.8 % > 1 %; 75.9 s, check 0.001); re-record
+2026-10-10 15:24:14 D8 20261010_152122 KEEP (76.4 s, IMU 0.8 %, check 0.002)
+2026-11-12 20:15:43 R02 20261112_200642 KEEP (76.9 s, IMU 0.0 %, 9 flat ev 0.005) [scripted]
+2026-11-12 20:26:03 R03 20261112_201746 KEEP (101.4 s, IMU 0.0 %, 10 flat ev 0.000) [scripted]
+2026-11-12 20:36:07 R06 20261112_202826 KEEP (76.2 s, IMU 0.0 %, 8 flat ev 0.000) [scripted]
+2026-11-12 20:44:27 R07 20261112_203718 KEEP (81.9 s, IMU 0.0 %, 12 flat ev 0.000) [scripted]
+2026-11-12 20:51:56 R10 20261112_204446 KEEP (73.3 s, IMU 0.0 %, 9 flat ev 0.016) [scripted]
+2026-11-12 20:59:52 R12 20261112_205237 KEEP (81.9 s, IMU 0.0 %, 7 flat ev 0.000) [scripted]
+2026-11-12 21:11:03 R14 20261112_210022 FAIL (driver bug: extra 0.5 m reverse not in route; checks passed but route deviated; re-recorded) [scripted]
+2026-11-12 21:21:10 R14 20261112_211327 KEEP (76.5 s, IMU 0.0 %, 10 flat ev 0.000) [scripted]
+2026-11-12 21:29:21 R15 20261112_212143 KEEP (86.0 s, IMU 0.0 %, 11 flat ev 0.000) [scripted]
+2026-11-12 21:48:17 C1-check 20261112_214133 KEEP (95.0 s, IMU 0.1 %, 8 flat ev 0.000; gyro still mean -0.00003, VM -0.00037; gyro noise 0.0391 vs VM 0.0392) [scripted] -- 3b done AFTER the final sessions
+2026-11-13 18:43:33 R01 20261113_182812 KEEP (93.6 s, IMU 0.0 %, 11 flat ev 0.000) [scripted]
+2026-11-13 18:54:00 R04 20261113_184354 KEEP (85.0 s, IMU 0.0 %, 8 flat ev 0.000) [scripted]
+2026-11-13 19:20:26 R05 20261113_190634 KEEP (105.6 s, IMU 0.0 %, 10 flat ev 0.000) [scripted]
+2026-11-13 19:30:44 R08 20261113_192245 KEEP (83.9 s, IMU 0.0 %, 9 flat ev 0.000) [scripted]
+2026-11-13 19:38:16 R09 20261113_193110 KEEP (84.1 s, IMU 0.0 %, 10 flat ev 0.000) [scripted]
+2026-11-13 19:46:30 R11 20261113_193839 KEEP (95.3 s, IMU 0.0 %, 13 flat ev 0.000) [scripted]
+2026-11-13 19:54:39 R13 20261113_194655 KEEP (78.2 s, IMU 0.0 %, 8 flat ev 0.000) [scripted]
+2026-11-13 20:02:34 R16 20261113_195538 KEEP (80.9 s, IMU 0.0 %, 7 flat ev 0.000) [scripted]

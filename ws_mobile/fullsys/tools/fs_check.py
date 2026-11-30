@@ -33,9 +33,16 @@ from zupt.replay import gt_truth, load_session  # noqa: E402
 # 4-12, lane 5 rumble strips 6-8. Margin 0.3 m.
 LANE_PITCH, LANE_HALF, ZONE_MARGIN = 3.8, 1.9, 0.3
 ROUGH = {3: [(4.0, 12.0)], 4: [(4.0, 12.0)], 5: [(6.0, 8.0)]}
+# test_world (tools/gen_test_world.py, FINDINGS W amendment 2): rectangles (x0, x1, y0, y1) -- bumpy road (south
+# corridor), sand-like grains (east area), two hills (north corridor). Margin 0.3 m.
+TEST_RECTS = [(7.5, 12.5, 0.0, 4.0), (17.0, 22.0, 4.0, 10.0), (5.0, 17.0, 10.0, 14.0)]
+ZONES = {'terrain', 'test'}
 
 
-def in_rough(x, y):
+def in_rough(x, y, world='terrain'):
+    if world == 'test':
+        m = ZONE_MARGIN
+        return any(a - m <= x <= b + m and c - m <= y <= d + m for a, b, c, d in TEST_RECTS)
     i = int(round(y / LANE_PITCH))
     if abs(y - LANE_PITCH * i) > LANE_HALF:
         return False
@@ -60,7 +67,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('session')
     ap.add_argument('--data', default=_P.DATA)
-    ap.add_argument('--world', choices=('indoor', 'terrain'), default='indoor')
+    ap.add_argument('--world', choices=('indoor', 'terrain', 'test'), default='indoor')
     a = ap.parse_args()
     s = a.session
     print(f'session {s}  ({a.data})')
@@ -91,7 +98,7 @@ def main():
     flat, rough = [], []
     for t0, _, _, _, err in rows:
         m = (tg >= t0 - 0.1) & (tg <= t0 + 1.0)
-        r = a.world == 'terrain' and any(in_rough(x, y) for x, y in zip(g.gt_x.values[m], g.gt_y.values[m]))
+        r = a.world in ZONES and any(in_rough(x, y, a.world) for x, y in zip(g.gt_x.values[m], g.gt_y.values[m]))
         (rough if r else flat).append((t0, err))
     worst = max((abs(e) for _, e in flat), default=float('nan'))
     imu_ok = len(flat) >= 3 and worst <= 0.02
