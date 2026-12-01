@@ -1,0 +1,312 @@
+== 2026-12-01 19:30:11 provenance
+commit 5433c2f; uncommitted files: 1
+bfc48cc8d7b63948  config/test_sessions.txt
+b3f92253c929fc98  ../fullsys_logs/models/rel_FINAL.pt
+cf5c9f1a3c4ce53b  ../fullsys_logs/models/slip_FINAL.pt
+be5e5e6c5464628b  ../fullsys_logs/models/li_FINAL.pt
+f4384806ccc9ed5f  ../results/fullsys_calibration_choice.json
+== 2026-12-01 19:30:11 features (std / sigma / end / unseen)
+16 sessions pass fs_check: ['20261113_182812', '20261112_200642', '20261112_201746', '20261113_184354', '20261113_190634', '20261112_202826', '20261112_203718', '20261113_192245', '20261113_193110', '20261112_204446', '20261113_193839', '20261112_205237', '20261113_194655', '20261112_211327', '20261112_212143', '20261113_195538']
+432 runs (clean + 26 faults per session)
+  10/432  (6 s)
+  20/432  (10 s)
+  30/432  (15 s)
+  40/432  (20 s)
+  50/432  (24 s)
+  60/432  (28 s)
+  70/432  (32 s)
+  80/432  (38 s)
+  90/432  (44 s)
+  100/432  (48 s)
+  110/432  (53 s)
+  120/432  (57 s)
+  130/432  (63 s)
+  140/432  (68 s)
+  150/432  (73 s)
+  160/432  (77 s)
+  170/432  (81 s)
+  180/432  (86 s)
+  190/432  (91 s)
+  200/432  (95 s)
+  210/432  (100 s)
+  220/432  (105 s)
+  230/432  (109 s)
+  240/432  (114 s)
+  250/432  (119 s)
+  260/432  (123 s)
+  270/432  (127 s)
+  280/432  (133 s)
+  290/432  (139 s)
+  300/432  (145 s)
+  310/432  (151 s)
+  320/432  (156 s)
+  330/432  (162 s)
+  340/432  (168 s)
+  350/432  (175 s)
+  360/432  (181 s)
+  370/432  (189 s)
+  380/432  (196 s)
+  390/432  (206 s)
+  400/432  (215 s)
+  410/432  (220 s)
+  420/432  (225 s)
+  430/432  (230 s)
+  432/432  (230 s)
+
+integrity check (development): worst severity RMSE / clean RMSE >= 1.05
+  256/264 pass; below 1.05: ['20261010_143058 imu dropout x1.01', '20261017_161215 imu noise x0.96', '20261017_163826 odom dropout x1.03', '20261112_205237 imu bias x0.99', '20261112_205237 imu drift x1.02', '20261112_205237 imu dropout x1.00', '20261112_205237 imu noise x1.03', '20261113_190634 odom noise x1.01']
+F10 slip label (% of rows, clean runs): 20261113_182812 3.7, 20261112_200642 3.8, 20261112_201746 2.6, 20261113_184354 4.1, 20261113_190634 3.5, 20261112_202826 6.9, 20261112_203718 5.9, 20261113_192245 2.6, 20261113_193110 11.9, 20261112_204446 6.5, 20261113_193839 2.5, 20261112_205237 3.3, 20261113_194655 17.0, 20261112_211327 19.1, 20261112_212143 3.8, 20261113_195538 6.8
+wrote 891 files to /home/kushagra/ws_mobile/fullsys_logs/features
+16 sessions pass fs_check: ['20261113_182812', '20261112_200642', '20261112_201746', '20261113_184354', '20261113_190634', '20261112_202826', '20261112_203718', '20261113_192245', '20261113_193110', '20261112_204446', '20261113_193839', '20261112_205237', '20261113_194655', '20261112_211327', '20261112_212143', '20261113_195538']
+432 runs (clean + 26 faults per session)
+  10/432  (7 s)
+  20/432  (13 s)
+  30/432  (18 s)
+  40/432  (23 s)
+  50/432  (27 s)
+  60/432  (31 s)
+  70/432  (37 s)
+  80/432  (42 s)
+  90/432  (48 s)
+  100/432  (52 s)
+  110/432  (56 s)
+  120/432  (61 s)
+  130/432  (67 s)
+  140/432  (72 s)
+  150/432  (77 s)
+  160/432  (81 s)
+  170/432  (85 s)
+  180/432  (89 s)
+  190/432  (94 s)
+  200/432  (98 s)
+  210/432  (102 s)
+  220/432  (108 s)
+  230/432  (112 s)
+  240/432  (116 s)
+  250/432  (120 s)
+  260/432  (127 s)
+  270/432  (132 s)
+  280/432  (138 s)
+  290/432  (143 s)
+  300/432  (148 s)
+  310/432  (155 s)
+  320/432  (159 s)
+  330/432  (163 s)
+  340/432  (170 s)
+  350/432  (175 s)
+  360/432  (178 s)
+  370/432  (183 s)
+  380/432  (187 s)
+  390/432  (191 s)
+  400/432  (196 s)
+  410/432  (200 s)
+  420/432  (204 s)
+  430/432  (209 s)
+  432/432  (210 s)
+
+integrity check (development): worst severity RMSE / clean RMSE >= 1.05
+  170/192 pass; below 1.05: ['20261010_130530 imu noise x0.96', '20261010_143058 imu bias x1.03', '20261010_143058 imu drift x1.01', '20261010_143058 imu dropout x1.01', '20261010_143058 imu noise x0.99', '20261010_143058 odom drift x0.72', '20261010_143931 odom noise x0.46', '20261010_152122 imu noise x0.82', '20261112_202826 imu noise x0.88', '20261112_202826 odom noise x1.01', '20261112_205237 imu bias x0.99', '20261112_205237 imu drift x1.02', '20261112_205237 imu dropout x1.00', '20261112_205237 imu noise x1.03', '20261112_211327 odom noise x1.04', '20261112_212143 imu noise x0.89', '20261113_190634 imu noise x0.97', '20261113_190634 odom noise x0.71', '20261113_193110 odom noise x0.94', '20261113_194655 imu noise x0.91', '20261113_194655 odom noise x1.05', '20261113_195538 odom noise x0.90']
+F10 slip label (% of rows, clean runs): 20261113_182812 3.7, 20261112_200642 3.8, 20261112_201746 2.6, 20261113_184354 4.1, 20261113_190634 3.5, 20261112_202826 6.9, 20261112_203718 5.9, 20261113_192245 2.6, 20261113_193110 11.9, 20261112_204446 6.5, 20261113_193839 2.5, 20261112_205237 3.3, 20261113_194655 17.0, 20261112_211327 19.1, 20261112_212143 3.8, 20261113_195538 6.8
+wrote 648 files to /home/kushagra/ws_mobile/fullsys_logs/features_sigma
+16 sessions pass fs_check: ['20261113_182812', '20261112_200642', '20261112_201746', '20261113_184354', '20261113_190634', '20261112_202826', '20261112_203718', '20261113_192245', '20261113_193110', '20261112_204446', '20261113_193839', '20261112_205237', '20261113_194655', '20261112_211327', '20261112_212143', '20261113_195538']
+432 runs (clean + 26 faults per session)
+  10/432  (5 s)
+  20/432  (10 s)
+  30/432  (14 s)
+  40/432  (19 s)
+  50/432  (24 s)
+  60/432  (28 s)
+  70/432  (32 s)
+  80/432  (40 s)
+  90/432  (52 s)
+  100/432  (57 s)
+  110/432  (63 s)
+  120/432  (67 s)
+  130/432  (73 s)
+  140/432  (79 s)
+  150/432  (84 s)
+  160/432  (89 s)
+  170/432  (94 s)
+  180/432  (98 s)
+  190/432  (103 s)
+  200/432  (108 s)
+  210/432  (112 s)
+  220/432  (117 s)
+  230/432  (122 s)
+  240/432  (126 s)
+  250/432  (131 s)
+  260/432  (135 s)
+  270/432  (139 s)
+  280/432  (144 s)
+  290/432  (149 s)
+  300/432  (155 s)
+  310/432  (161 s)
+  320/432  (165 s)
+  330/432  (169 s)
+  340/432  (174 s)
+  350/432  (178 s)
+  360/432  (182 s)
+  370/432  (186 s)
+  380/432  (191 s)
+  390/432  (195 s)
+  400/432  (200 s)
+  410/432  (205 s)
+  420/432  (209 s)
+  430/432  (215 s)
+  432/432  (216 s)
+
+integrity check (development): worst severity RMSE / clean RMSE >= 1.05
+  181/192 pass; below 1.05: ['20261010_143058 imu dropout x1.00', '20261010_143058 imu noise x0.64', '20261010_143931 imu dropout x1.02', '20261010_143931 odom noise x0.98', '20261112_201746 odom dropout x1.00', '20261112_202826 odom dropout x0.72', '20261112_205237 imu dropout x1.01', '20261112_205237 imu noise x1.03', '20261113_190634 odom noise x0.34', '20261113_193839 imu dropout x1.02', '20261113_193839 imu noise x0.92']
+F10 slip label (% of rows, clean runs): 20261113_182812 3.7, 20261112_200642 3.8, 20261112_201746 2.6, 20261113_184354 4.1, 20261113_190634 3.5, 20261112_202826 6.9, 20261112_203718 5.9, 20261113_192245 2.6, 20261113_193110 11.9, 20261112_204446 6.5, 20261113_193839 2.5, 20261112_205237 3.3, 20261113_194655 17.0, 20261112_211327 19.1, 20261112_212143 3.8, 20261113_195538 6.8
+wrote 648 files to /home/kushagra/ws_mobile/fullsys_logs/features_end
+E: 16 sessions, 288 unseen-fault runs -> /home/kushagra/ws_mobile/fullsys_logs/features_unseen
+
+injection check (share of samples changed after onset, mean |error| in std) -- no method evaluated:
+                     affected  mean_err_std
+type       severity                        
+gyro_sat   high         0.158         0.245
+           low          0.091         0.071
+           medium       0.115         0.147
+gyro_scale high         1.000         0.145
+           low          1.000         0.025
+           medium       1.000         0.073
+gyro_spike high         0.098         0.980
+           low          0.020         0.202
+           medium       0.039         0.393
+odom_scale high         0.664         0.261
+           low          0.677         0.067
+           medium       0.653         0.129
+odom_spike high         0.099         0.989
+           low          0.020         0.197
+           medium       0.041         0.406
+odom_zero  high         0.325         0.637
+           low          0.070         0.133
+           medium       0.166         0.333
+== main exists, skipped
+== lidar exists, skipped
+== unseen exists, skipped
+== 2026-12-01 19:45:16 set sigma
+FR sigma: 16 sessions; methods ['hybrid', 'fixed', 'chi2', 'sage_husa', 'li']; frozen {'gate': 0.5, 'chi2': 'both99', 'pslip': 0.5, 'k': 50.0, 'rl_gate': 0.5}; baselines {'chi2': {'chi2': 'both95'}, 'sage_husa': {'b': 0.98}, 'li': {'gs': 0.7, 'gt': 0.6}}
+wrote 2080 rows -> /home/kushagra/ws_mobile/results/final/final_sigma.csv
+== 2026-12-01 22:08:36 set end
+FR end: 16 sessions; methods ['hybrid', 'fixed', 'chi2', 'sage_husa', 'li']; frozen {'gate': 0.5, 'chi2': 'both99', 'pslip': 0.5, 'k': 50.0, 'rl_gate': 0.5}; baselines {'chi2': {'chi2': 'both95'}, 'sage_husa': {'b': 0.98}, 'li': {'gs': 0.7, 'gt': 0.6}}
+wrote 2080 rows -> /home/kushagra/ws_mobile/results/final/final_end.csv
+== 2026-12-02 00:35:13 statistics
+FINAL (confirmatory) statistics: q = median RMSE change of hybrid vs X (%), 95 % cluster-bootstrap CI over sessions, sessions where hybrid better, exact Wilcoxon over sessions.
+
+PRIMARY family (Holm over 4):
+ family       group metric          comparison     q    lo    hi  sess_better  n_sess  runs       p  p_holm   verdict
+PRIMARY main faults   rmse     hybrid vs fixed -73.5 -80.2 -64.3           16      16   416 0.00003 0.00012 CONFIRMED
+PRIMARY main faults   rmse      hybrid vs chi2 -19.9 -28.8  -7.0           14      16   416 0.00015 0.00031 CONFIRMED
+PRIMARY main faults   rmse hybrid vs sage_husa -28.2 -37.8  -9.0           13      16   416 0.00131 0.00131 CONFIRMED
+PRIMARY main faults   rmse        hybrid vs li -89.1 -92.5 -83.0           16      16   416 0.00003 0.00012 CONFIRMED
+
+No-harm (clean, hybrid vs fixed) and secondary analyses (unadjusted p, descriptive):
+   family             group     metric             comparison     q    lo    hi  sess_better  n_sess  runs       p
+  no-harm        main clean       rmse        hybrid vs fixed -54.1 -71.2 -33.0           15      16    16 0.00021
+secondary        main clean       rmse         hybrid vs chi2 -18.3 -34.3  -3.2           13      16    16 0.01825
+secondary        main clean       rmse    hybrid vs sage_husa -13.1 -49.7  12.0           10      16    16 0.09344
+secondary        main clean       rmse           hybrid vs li -73.9 -90.1 -61.0           16      16    16 0.00003
+ ablation       main faults       rmse   hybrid vs abl_no_rel -14.6 -28.9  -9.4           15      16   416 0.00006
+ ablation       main faults       rmse hybrid vs abl_no_pslip  -1.4  -7.8   1.0           10      16   416 0.10458
+ ablation       main faults       rmse  hybrid vs abl_no_chi2  -1.8  -5.7  -0.5           12      16   416 0.02557
+ ablation       main faults       rmse hybrid vs abl_no_stale   0.0   0.0   0.0            0      16   416 1.00000
+ ablation       main faults       rmse    hybrid vs abl_no_5c   0.0   0.0   0.0            2      16   416 0.50000
+ ablation       main faults       rmse hybrid vs abl_no_lidar -43.9 -55.1 -36.1           14      16   416 0.00269
+ ablation        main clean       rmse   hybrid vs abl_no_rel  -3.9 -16.8   0.8           12      16    16 0.11667
+ ablation        main clean       rmse hybrid vs abl_no_pslip -18.8 -26.9   2.6           11      16    16 0.06540
+ ablation        main clean       rmse  hybrid vs abl_no_chi2  -2.3 -13.4   1.3            9      16    16 0.17535
+ ablation        main clean       rmse hybrid vs abl_no_stale   0.0   0.0   0.0            0      16    16 1.00000
+ ablation        main clean       rmse    hybrid vs abl_no_5c   0.0  -0.2   0.0            4      16    16 0.12500
+ ablation        main clean       rmse hybrid vs abl_no_lidar -31.8 -56.6  80.9           11      16    16 0.25223
+secondary             sigma       rmse        hybrid vs fixed -41.1 -51.0 -25.9           16      16   416 0.00003
+secondary             sigma       rmse         hybrid vs chi2 -21.1 -27.3 -12.5           14      16   416 0.00015
+secondary             sigma       rmse    hybrid vs sage_husa -13.3 -25.6  -2.6           10      16   416 0.02496
+secondary             sigma       rmse           hybrid vs li -67.9 -78.0 -58.0           16      16   416 0.00003
+secondary               end       rmse        hybrid vs fixed -51.5 -61.7 -38.5           16      16   416 0.00003
+secondary               end       rmse         hybrid vs chi2 -14.5 -22.8  -4.7           13      16   416 0.00763
+secondary               end       rmse    hybrid vs sage_husa -14.3 -23.4  -2.6           11      16   416 0.02139
+secondary               end       rmse           hybrid vs li -84.8 -90.0 -80.2           16      16   416 0.00003
+secondary end (after fault) rmse_after        hybrid vs fixed -51.8 -62.1 -38.3           16      16   416 0.00003
+secondary end (after fault) rmse_after         hybrid vs chi2 -15.4 -23.9  -5.0           13      16   416 0.00629
+secondary end (after fault) rmse_after    hybrid vs sage_husa -15.6 -25.6  -3.1           12      16   416 0.01099
+secondary end (after fault) rmse_after           hybrid vs li -85.4 -89.9 -79.7           16      16   416 0.00003
+secondary       lidar:lidar       rmse        hybrid vs fixed -65.1 -72.1 -44.8           16      16   240 0.00003
+secondary       lidar:lidar       rmse         hybrid vs chi2 -18.8 -32.6  -6.4           12      16   240 0.01099
+secondary       lidar:lidar       rmse    hybrid vs sage_husa -26.5 -54.2  -9.2           11      16   240 0.01550
+secondary       lidar:lidar       rmse           hybrid vs li -79.9 -92.3 -67.1           16      16   240 0.00003
+secondary       lidar:lidar       rmse hybrid vs abl_no_stale   0.0   0.0   0.0            0      16   240 1.00000
+secondary       lidar:lidar       rmse hybrid vs abl_no_lidar  -6.6 -22.9  23.3           10      16   240 0.59659
+secondary     lidar:overlap       rmse        hybrid vs fixed -92.6 -96.1 -78.2           16      16   144 0.00003
+secondary     lidar:overlap       rmse         hybrid vs chi2 -15.8 -32.9  -2.2           11      16   144 0.06540
+secondary     lidar:overlap       rmse    hybrid vs sage_husa -82.8 -91.4 -48.2           16      16   144 0.00003
+secondary     lidar:overlap       rmse           hybrid vs li -93.3 -96.0 -88.6           15      16   144 0.00006
+secondary     lidar:overlap       rmse hybrid vs abl_no_stale   0.0   0.0   0.0            0      16   144 1.00000
+secondary     lidar:overlap       rmse hybrid vs abl_no_lidar  -0.1  -3.0   2.3            8      16   144 0.89993
+secondary            unseen       rmse        hybrid vs fixed -38.9 -47.6 -23.6           16      16   288 0.00003
+secondary            unseen       rmse         hybrid vs chi2  -5.7 -15.5   1.5           10      16   288 0.17535
+secondary            unseen       rmse    hybrid vs sage_husa -14.6 -20.6  -3.1           12      16   288 0.00763
+secondary            unseen       rmse           hybrid vs li -71.9 -84.9 -58.6           16      16   288 0.00003
+secondary   unseen:gyro_sat       rmse        hybrid vs fixed -12.1 -35.1   0.3           10      16    48 0.10458
+secondary   unseen:gyro_sat       rmse         hybrid vs chi2  -8.6 -18.2   2.6           11      16    48 0.32251
+secondary   unseen:gyro_sat       rmse    hybrid vs sage_husa -10.6 -28.2  40.7           10      16    48 0.89993
+secondary   unseen:gyro_sat       rmse           hybrid vs li -12.0 -49.5   3.6            9      16    48 0.29785
+secondary unseen:gyro_scale       rmse        hybrid vs fixed -35.4 -43.3 -27.3           15      16    48 0.00015
+secondary unseen:gyro_scale       rmse         hybrid vs chi2  -4.7 -15.5  18.2           10      16    48 0.27444
+secondary unseen:gyro_scale       rmse    hybrid vs sage_husa  -7.6 -25.8  13.2           11      16    48 0.43320
+secondary unseen:gyro_scale       rmse           hybrid vs li -31.5 -67.2 -22.5           15      16    48 0.00009
+secondary unseen:gyro_spike       rmse        hybrid vs fixed -80.6 -88.9 -68.3           16      16    48 0.00003
+secondary unseen:gyro_spike       rmse         hybrid vs chi2  -4.4 -22.1   7.6            9      16    48 1.00000
+secondary unseen:gyro_spike       rmse    hybrid vs sage_husa -30.7 -56.3 -10.0           12      16    48 0.00418
+secondary unseen:gyro_spike       rmse           hybrid vs li -91.5 -94.5 -86.6           16      16    48 0.00003
+secondary unseen:odom_scale       rmse        hybrid vs fixed  -7.3 -32.2   7.1            9      16    48 0.29785
+secondary unseen:odom_scale       rmse         hybrid vs chi2  -5.0 -10.7  -1.2           13      16    48 0.01825
+secondary unseen:odom_scale       rmse    hybrid vs sage_husa -17.9 -22.2 -14.8           15      16    48 0.00009
+secondary unseen:odom_scale       rmse           hybrid vs li -44.3 -60.2 -30.6           14      16    48 0.00021
+secondary unseen:odom_spike       rmse        hybrid vs fixed -54.5 -71.8 -16.4           12      16    48 0.00763
+secondary unseen:odom_spike       rmse         hybrid vs chi2 -11.7 -27.7   9.7           10      16    48 0.49542
+secondary unseen:odom_spike       rmse    hybrid vs sage_husa  -7.3 -27.5   2.2           11      16    48 0.06540
+secondary unseen:odom_spike       rmse           hybrid vs li -75.8 -84.9 -71.7           14      16    48 0.00168
+secondary  unseen:odom_zero       rmse        hybrid vs fixed -40.1 -62.8 -22.8           14      16    48 0.00043
+secondary  unseen:odom_zero       rmse         hybrid vs chi2  -6.0 -28.5  14.4            9      16    48 0.37546
+secondary  unseen:odom_zero       rmse    hybrid vs sage_husa  -4.3 -20.3   9.6            8      16    48 0.66855
+secondary  unseen:odom_zero       rmse           hybrid vs li -96.1 -97.7 -93.2           16      16    48 0.00003
+
+Mean RMSE by set and method (m):
+[main]
+method   abl_no_5c  abl_no_chi2  abl_no_lidar  abl_no_pslip  abl_no_rel  abl_no_stale   chi2  fixed  hybrid      li  sage_husa
+type                                                                                                                          
+bias         1.459        1.767         2.269         0.856       3.010         1.427  1.010  9.485   1.427  10.497      2.952
+clean        0.100        0.102         0.147         0.139       0.121         0.099  0.131  0.223   0.099   0.967      0.164
+drift        2.052        1.842         2.660         1.702       2.660         1.736  2.134  5.675   1.736   7.088      2.742
+dropout      0.322        0.440         0.581         0.413       1.252         0.318  1.082  1.445   0.318   2.502      1.308
+noise        0.369        0.492         0.931         0.372       0.633         0.368  0.541  1.645   0.368   2.356      0.543
+[sigma]
+method    chi2  fixed  hybrid     li  sage_husa
+type                                           
+bias     1.069  1.506   0.749  2.170      1.133
+drift    0.841  0.922   0.619  1.424      0.796
+dropout  1.082  1.445   0.318  2.502      1.308
+noise    0.510  0.486   0.379  1.004      0.418
+[end]
+method    chi2  fixed  hybrid     li  sage_husa
+type                                           
+bias     0.634  4.170   1.092  6.770      0.889
+drift    1.569  2.465   1.341  4.070      1.391
+dropout  1.021  1.251   0.279  2.218      1.423
+noise    0.400  1.175   0.324  1.814      0.431
+[lidar]
+method   abl_no_lidar  abl_no_stale   chi2  fixed  hybrid      li  sage_husa
+type                                                                        
+lidar           0.147         0.794  0.981  0.851   0.145   1.596      0.915
+overlap         1.588         2.870  2.462  8.782   1.870  10.212      5.149
+[unseen]
+method       chi2  fixed  hybrid     li  sage_husa
+type                                              
+gyro_sat    1.872  2.147   1.810  2.073      1.860
+gyro_scale  0.734  1.067   0.708  1.624      0.881
+gyro_spike  0.167  0.859   0.142  1.572      0.288
+odom_scale  0.398  0.424   0.376  1.141      0.467
+odom_spike  0.565  0.603   0.534  1.489      0.573
+odom_zero   0.134  0.209   0.107  3.022      0.130
+== 2026-12-02 00:38:07 FINAL ALL DONE
